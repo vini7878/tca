@@ -1,0 +1,9 @@
+{
+  "name": "TCA9548A",
+  "version": "0.0.1",
+  "description": "Extensão MakeCode para controlar multiplexador I2C TCA9548A com blocos individuais por canal.",
+  "files": [
+    "tca9548a.ts"
+  ],
+  "dependencies": {}
+}
